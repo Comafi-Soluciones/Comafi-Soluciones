@@ -4,233 +4,178 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>COMAFI SOLUCIONES | Guía de Pago</title>
+<title>Guía de Pago | Comafi Soluciones</title>
 
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 
 <style>
 
-:root{
---comafi-blue:#003B7A;
---comafi-light:#005BAC;
---comafi-cyan:#00AEEF;
---bg:#F5F7FA;
-}
-
 *{
-margin:0;
-padding:0;
-box-sizing:border-box;
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
 }
 
 body{
-font-family:'Inter',sans-serif;
-background:var(--bg);
-color:#1f2937;
+    font-family:'Montserrat',sans-serif;
+    background:#f4f7fa;
+    color:#002a5c;
 }
 
-.banner{
-    width:100%;
-    background:white;
+header{
+    background:linear-gradient(135deg,#002a5c,#004b8d);
+    padding:25px;
+    text-align:center;
+    color:white;
+    box-shadow:0 2px 10px rgba(0,0,0,.15);
 }
 
-.banner-img{
-    width:100%;
-    display:block;
-    max-height:450px;
-    object-fit:cover;
+header h1{
+    font-size:2rem;
+    font-weight:700;
+}
+
+header p{
+    margin-top:8px;
+    font-size:1rem;
+    opacity:.9;
 }
 
 .container{
-max-width:1000px;
-margin:auto;
-padding:40px 20px;
+    max-width:1200px;
+    margin:auto;
+    padding:40px 20px;
 }
 
 .card{
-background:white;
-padding:30px;
-border-radius:18px;
-box-shadow:0 10px 30px rgba(0,0,0,.08);
+    background:white;
+    border-radius:20px;
+    padding:30px;
+    box-shadow:0 5px 25px rgba(0,0,0,.08);
 }
 
-.btns{
-display:flex;
-justify-content:center;
-gap:15px;
-flex-wrap:wrap;
-margin-top:30px;
+.main-image{
+    width:100%;
+    border-radius:15px;
+    display:block;
+}
+
+.actions{
+    display:flex;
+    gap:20px;
+    justify-content:center;
+    flex-wrap:wrap;
+    margin-top:35px;
 }
 
 .btn{
-padding:16px 24px;
-border-radius:12px;
-text-decoration:none;
-font-weight:700;
-transition:.3s;
-}
-
-.bot{
- background:#25D366;
-  color:white;
-
-  box-shadow:0 8px 20px rgba(37,211,102,.30);
-}
-
-.bot{ transform:translateY(-2px);
-}
-        
-.btn-asesor{
-    display:inline-flex;
-    align-items:center;
-    justify-content:center;
-    gap:10px;
-    padding:14px 28px;
-    background:#005AA9; /* Azul corporativo */
-    color:#ffffff !important;
     text-decoration:none;
-    border:none;
-    border-radius:14px;
+    padding:18px 30px;
+    border-radius:12px;
+    font-size:16px;
     font-weight:700;
-    font-size:18px;
-    transition:all .3s ease;
-    
-    /* Sombra similar a WhatsApp */
-    box-shadow:0 8px 25px rgba(0, 90, 169, 0.35);
+    transition:.3s;
+    min-width:250px;
+    text-align:center;
+    color:white;
 }
 
-.btn-asesor:hover{
-    background:#00498a;
-    color:#ffffff !important;
-    transform:translateY(-2px);
-    box-shadow:0 12px 30px rgba(0, 90, 169, 0.45);
+.btn-call{
+    background:linear-gradient(135deg,#002a5c,#004b8d);
 }
 
-.btn-asesor:visited,
-.btn-asesor:active,
-.btn-asesor:focus{
-    color:#ffffff !important;
-    text-decoration:none;
-}
-.btn:hover{
-transform:translateY(-2px);
+.btn-call:hover{
+    transform:translateY(-3px);
+    box-shadow:0 8px 25px rgba(0,42,92,.35);
 }
 
-.guide{
-width:100%;
-max-width:700px;
-display:block;
-margin:auto;
-border-radius:16px;
-margin-top:30px;
+.btn-whatsapp{
+    background:#25D366;
 }
 
-.notice{
-margin-top:25px;
-padding:20px;
-background:#eef8ff;
-border-left:5px solid #00AEEF;
-border-radius:10px;
+.btn-whatsapp:hover{
+    transform:translateY(-3px);
+    box-shadow:0 8px 25px rgba(37,211,102,.35);
 }
 
-.notice h3{
-margin-bottom:10px;
-color:#003B7A;
+.info{
+    margin-top:30px;
+    background:#eef6fc;
+    border-left:5px solid #00a3e0;
+    padding:20px;
+    border-radius:10px;
+}
+
+.info h3{
+    margin-bottom:10px;
+    color:#002a5c;
 }
 
 footer{
-padding:30px;
-text-align:center;
-color:#6b7280;
+    text-align:center;
+    padding:30px;
+    color:#666;
+    font-size:14px;
 }
 
 @media(max-width:768px){
 
-.card{
-padding:20px;
-}
+    header h1{
+        font-size:1.6rem;
+    }
 
-.btn{
-width:100%;
-text-align:center;
-}
+    .btn{
+        width:100%;
+    }
 
 }
 
 </style>
 
 </head>
-
 <body>
 
-<section class="banner">
-
-
-    <img
-        src="banner-comafi.jpg"
-        alt="Comafi Soluciones"
-        class="banner-img">
-
-
-
-</section>
+<header>
+    <h1>COMAFI SOLUCIONES</h1>
+    <p>Guía de Pago mediante Mercado Pago</p>
+</header>
 
 <div class="container">
 
-<div class="card">
+    <div class="card">
 
-<h2>
-¿Cómo realizar el pago en MERCADO PAGO?
-</h2>
+        <img src="guia-comafi-mp.jpg"
+             alt="Guía de Pago Comafi Soluciones"
+             class="main-image">
 
-<p>
-Seguí la siguiente guía para completar el proceso de forma rápida y segura.
-</p>
+        <div class="actions">
 
+            <a href="tel:+541151717200" class="btn btn-call">
+                📞 Hablar con un Asesor
+            </a>
 
-<img
-src="guia-comafi-mp.jpg"
-alt="Guía Mercado Pago"
-class="guide">
+            <a href="https://wa.me/5491140318462?text=Hola&utm_source=fiduciarios&utm_medium=sms&utm_campaign=fiduciarios_ws"
+               target="_blank"
+               class="btn btn-whatsapp">
+                💬 Asistente Virtual
+            </a>
 
-<div class="notice">
-<div class="btns">
+        </div>
 
-<a
-href="tel:+541151717200"
-class="btn btn-asesor">
+        <div class="info">
+            <h3>Importante</h3>
+            <p>
+                Verificá los datos del titular y el importe antes de confirmar el pago.
+                Una vez realizado, conservá el comprobante.
+            </p>
+        </div>
 
-📞 Hablar con un Asesor
-
-</a>
-
-<a
-class="btn bot"
-href="https://wa.me/5491140318462?text=Hola&utm_source=fiduciarios&utm_medium=sms&utm_campaign=fiduciarios_ws"
-target="_blank">
-
-🤖 Asistencia Virtual
-
-</a>
-
-</div>
-
-<h3>Importante</h3>
-
-<p>
-Verificá los datos del titular antes de confirmar el pago y conservá el comprobante emitido por Mercado Pago.
-</p>
-
-</div>
-
-</div>
+    </div>
 
 </div>
 
 <footer>
-
-COMAFI SOLUCIONES
-
+    © Comafi Soluciones - Todos los derechos reservados
 </footer>
 
 </body>
